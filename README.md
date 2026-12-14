@@ -4,7 +4,7 @@ I'm an independent product developer. I was previously a senior engineer at Meta
 
 ## Current projects
 
-- [woostack](https://woostack-docs.adam-nathaniel-woo.workers.dev/): a guide to building and publishing software with AI tools as an independent developer, with skills, tools, tech stack recommendations, and agent automations.
+- [woostack](https://woostack.adam-nathaniel-woo.workers.dev/): a guide to building and publishing software with AI tools as an independent developer, with skills, tools, tech stack recommendations, and agent automations.
 - [pi-subagents](https://www.npmjs.com/package/@howarewoo/pi-subagents): a native subagent extension for Pi.
 - [pi-btw](https://www.npmjs.com/package/@howarewoo/pi-btw): a Pi extension for read-only side conversations that run concurrently and save their thread history.
 
